@@ -5,3 +5,4 @@ pytesseract
 tqdm
 regex
 pytest
+pytest-cov
