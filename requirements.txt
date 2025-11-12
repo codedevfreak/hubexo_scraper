@@ -1,0 +1,7 @@
+requests
+pdfplumber
+pillow
+pytesseract
+tqdm
+regex
+pytest

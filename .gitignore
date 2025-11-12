@@ -1,0 +1,30 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Envs
+.venv/
+env/
+venv/
+
+# Distribution / packaging
+.build/
+dist/
+*.egg-info/
+*.egg
+
+# Data and outputs
+data/
+output.json
+*.log
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE specific
+.idea/
